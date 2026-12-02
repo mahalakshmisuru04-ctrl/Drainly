@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Drainly</string>
+    <string name="widget_collecting">Collecting data…</string>
+    <string name="widget_open_app">Open Drainly</string>
+</resources>

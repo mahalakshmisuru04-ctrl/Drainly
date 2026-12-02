@@ -1,0 +1,229 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1080" height="1080" viewBox="0 0 1080 1080">
+
+  <defs>
+    <linearGradient id="robotBody" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFF9F1"/>
+      <stop offset="1" stop-color="#E8E6ED"/>
+    </linearGradient>
+
+    <linearGradient id="redSign" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF3038"/>
+      <stop offset="1" stop-color="#D90012"/>
+    </linearGradient>
+
+    <linearGradient id="blueBackground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D7EAFF"/>
+      <stop offset="1" stop-color="#A9D1F8"/>
+    </linearGradient>
+
+    <style>
+      .outline {
+      stroke: #101D35;
+      stroke-width: 12;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      }
+      .navy {
+      fill: #18253E;
+      }
+      .yellow {
+      fill: #FFBB38;
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1080" fill="#FFFFFF"/>
+
+  <circle cx="540" cy="550" r="415"
+      fill="url(#blueBackground)"/>
+
+  <!-- Decorative circular strokes -->
+  <path d="M310 185 Q540 50 708 150"
+      fill="none" stroke="#86B8ED"
+      stroke-width="13" stroke-linecap="round"/>
+
+  <path d="M960 455 Q1040 720 790 910"
+      fill="none" stroke="#86B8ED"
+      stroke-width="12" stroke-linecap="round"/>
+
+  <path d="M240 805 Q105 610 220 400"
+      fill="none" stroke="#86B8ED"
+      stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Yellow sparkles -->
+  <path class="yellow"
+      d="M258 218 Q258 267 215 275
+           Q258 283 258 333
+           Q267 283 310 275
+           Q267 267 258 218Z"/>
+
+  <path class="yellow"
+      d="M185 505 Q185 535 157 542
+           Q185 549 185 579
+           Q192 549 220 542
+           Q192 535 185 505Z"/>
+
+  <path class="yellow"
+      d="M890 515 Q890 545 862 552
+           Q890 559 890 589
+           Q897 559 925 552
+           Q897 545 890 515Z"/>
+
+  <!-- Blue decorative marks -->
+  <path d="M170 280 L205 315"
+      stroke="#468CC7" stroke-width="32"
+      stroke-linecap="round"/>
+
+  <path d="M152 344 L196 356"
+      stroke="#468CC7" stroke-width="30"
+      stroke-linecap="round"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="510" cy="870" rx="260" ry="27"
+      fill="#7898C5" opacity=".65"/>
+
+  <!-- Robot handle -->
+  <path d="M375 295 L375 260
+           Q375 235 403 235
+           L490 235
+           Q520 235 520 263
+           L520 295"
+      fill="#AAB6CC" class="outline"/>
+
+  <path d="M393 280 L493 280"
+      stroke="#66748C" stroke-width="9"
+      stroke-linecap="round"/>
+
+  <!-- Robot body -->
+  <g transform="rotate(-3 475 580)">
+
+    <rect x="260" y="320" width="450" height="500"
+        rx="75" fill="#D9D9E0"
+        class="outline"/>
+
+    <rect x="275" y="335" width="420" height="470"
+        rx="68" fill="url(#robotBody)"
+        stroke="#F8FAFC" stroke-width="12"/>
+
+    <!-- Plus sign -->
+    <path d="M325 390 V440 M300 415 H350"
+        fill="none" stroke="#14213A"
+        stroke-width="13" stroke-linecap="round"/>
+
+    <!-- Minus sign -->
+    <path d="M580 415 H625"
+        stroke="#14213A" stroke-width="13"
+        stroke-linecap="round"/>
+
+    <!-- X eyes -->
+    <path d="M380 520 L440 580 M440 520 L380 580"
+        fill="none" stroke="#17243D"
+        stroke-width="17" stroke-linecap="round"/>
+
+    <path d="M550 510 L610 570 M610 510 L550 570"
+        fill="none" stroke="#17243D"
+        stroke-width="17" stroke-linecap="round"/>
+
+    <!-- Mouth -->
+    <ellipse cx="490" cy="625" rx="17" ry="27"
+        fill="#FF8791" stroke="#17243D"
+        stroke-width="9"/>
+
+    <!-- Battery indicator -->
+    <rect x="320" y="690" width="355" height="90"
+        rx="35" fill="#F3F0F4"
+        stroke="#17243D" stroke-width="12"/>
+
+    <path d="M355 700 H435 V770 H355
+             Q330 770 330 745 V730
+             Q330 700 355 700Z"
+        fill="#EB1D27"/>
+
+    <!-- Left arm -->
+    <path d="M285 675 Q225 660 215 620
+             Q205 595 230 585
+             Q250 580 270 605"
+        fill="#FFF9F1" class="outline"/>
+
+  </g>
+
+  <!-- Robot legs -->
+  <path d="M400 915 Q380 955 390 978
+           Q400 1000 425 980
+           L465 915"
+      fill="#68758E" class="outline"/>
+
+  <path d="M565 915 L595 980
+           Q610 1000 625 980
+           Q635 965 620 915"
+      fill="#68758E" class="outline"/>
+
+  <!-- Stop sign pole -->
+  <path d="M765 415 L735 700
+           L715 790 Q710 810 730 815
+           L748 818 Q760 815 763 795
+           L800 510Z"
+      fill="#65738D" class="outline"/>
+
+  <!-- Right robot arm -->
+  <path d="M700 680 L755 640"
+      fill="none" stroke="#17243D"
+      stroke-width="18" stroke-linecap="round"/>
+
+  <!-- Arm joint -->
+  <circle cx="750" cy="655" r="37"
+      fill="#FFF9F1" class="outline"/>
+
+  <!-- STOP sign outer circle -->
+  <circle cx="815" cy="300" r="172"
+      fill="#E71926" stroke="#101D35"
+      stroke-width="13"/>
+
+  <circle cx="815" cy="300" r="155"
+      fill="url(#redSign)"
+      stroke="#FF777D" stroke-width="8"/>
+
+  <!-- Sign highlight -->
+  <path d="M690 285 Q700 250 730 230"
+      fill="none" stroke="#FF777D"
+      stroke-width="15" stroke-linecap="round"/>
+
+  <!-- Stop hand -->
+  <path d="M755 310
+           L752 255
+           Q751 235 765 232
+           Q782 229 783 249
+           L786 290
+           L790 220
+           Q792 198 810 198
+           Q829 198 829 220
+           L829 286
+           L837 237
+           Q841 218 858 222
+           Q875 226 871 245
+           L863 300
+           L876 272
+           Q884 253 899 263
+           Q913 273 904 292
+           L882 348
+           Q868 382 835 385
+           L795 385
+           Q763 378 760 348Z"
+      fill="#FFF9F1"
+      stroke="#8E1018"
+      stroke-width="10"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+
+  <!-- STOP text -->
+  <text x="815" y="442"
+      text-anchor="middle"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="69"
+      font-weight="900"
+      fill="#FFFFFF">STOP</text>
+
+</svg>

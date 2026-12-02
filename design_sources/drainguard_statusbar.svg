@@ -1,0 +1,110 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1080" height="1080" viewBox="0 0 1080 1080">
+
+  <g fill="none" stroke="#FFFFFF"
+      stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- Shield -->
+    <path d="M540 52
+      C718 124 858 168 1004 202
+      V478
+      C1004 724 846 922 540 1062
+      C234 922 76 724 76 478
+      V202
+      C222 168 362 124 540 52Z"
+        stroke-width="48"/>
+
+    <!-- Robot handle -->
+    <path d="M390 330 V290
+      Q390 250 430 250
+      H520 Q560 250 560 290
+      V330" stroke-width="32"/>
+
+    <!-- Robot body -->
+    <rect x="265" y="340" width="440" height="465"
+        rx="68" stroke-width="38"/>
+
+    <!-- Plus -->
+    <path d="M350 420 V480 M320 450 H380"
+        stroke-width="25"/>
+
+    <!-- Minus -->
+    <path d="M570 450 H625"
+        stroke-width="25"/>
+
+    <!-- X eyes -->
+    <path d="M370 525 L435 590 M435 525 L370 590
+             M535 525 L600 590 M600 525 L535 590"
+        stroke-width="29"/>
+
+    <!-- Mouth -->
+    <ellipse cx="485" cy="645" rx="18" ry="29"
+        stroke-width="20"/>
+
+    <!-- Battery -->
+    <rect x="325" y="695" width="325" height="80"
+        rx="34" stroke-width="23"/>
+
+    <!-- Battery terminal -->
+    <path d="M650 720 H675 V750 H650"
+        stroke-width="20"/>
+
+    <!-- Battery low level -->
+    <path d="M355 715 H420 V755 H355
+      Q340 755 340 740 V730
+      Q340 715 355 715Z"
+        fill="#FFFFFF" stroke="none"/>
+
+    <!-- Robot left arm -->
+    <path d="M270 625
+      Q220 585 205 620
+      Q195 660 250 690
+      L280 700" stroke-width="27"/>
+
+    <!-- Robot legs -->
+    <path d="M390 805 L365 870
+      Q350 915 390 915
+      Q420 915 450 850
+      M575 805 L600 870
+      Q620 915 645 895
+      Q660 875 635 805"
+        stroke-width="30"/>
+
+    <!-- STOP sign pole -->
+    <path d="M790 455 L755 735
+      L745 790" stroke-width="35"/>
+
+    <!-- Pole joint -->
+    <circle cx="765" cy="680" r="42"
+        stroke-width="25"/>
+
+    <!-- STOP sign -->
+    <circle cx="790" cy="325" r="155"
+        stroke-width="35"/>
+
+    <!-- Raised hand -->
+    <path d="M735 355
+      L730 290
+      Q730 265 752 265
+      Q774 265 774 290
+      L778 330
+      L780 235
+      Q780 205 805 205
+      Q830 205 830 235
+      L830 330
+      L840 265
+      Q845 240 868 248
+      Q890 255 882 280
+      L865 365
+      Q850 400 820 400
+      H785
+      Q745 395 735 355Z"
+        stroke-width="20"/>
+
+    <!-- STOP lettering -->
+    <path d="M705 445 H875"
+        stroke-width="25"/>
+
+  </g>
+</svg>
